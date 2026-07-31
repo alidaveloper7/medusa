@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@medusajs/admin-sdk": "2.11.0",
-    "@medusajs/cli": "2.11.0",
+    "@medusajs/cli": "2.18.0",
     "@medusajs/framework": "2.11.0",
     "@medusajs/medusa": "2.11.0"
   },
